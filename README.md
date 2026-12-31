@@ -2,7 +2,7 @@
 
 Decision roulette and craving log built with HTML, CSS, and vanilla JavaScript. Data is saved in localStorage.
 
-**Live Site:**
+**Live Site:** https://noreentolentino.github.io/saan-tayo-kakain/
 
 ## Features
 - Budget, distance, and recently-eaten filters
