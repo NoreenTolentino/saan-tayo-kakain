@@ -2,7 +2,7 @@
 
 Decision roulette and craving log built with HTML, CSS, and vanilla JavaScript. Data is saved in localStorage.
 
-**Live Site:**
+**Live preview:**
 
 ## Features
 - Budget, distance, and recently-eaten filters
@@ -14,7 +14,7 @@ Decision roulette and craving log built with HTML, CSS, and vanilla JavaScript. 
 Open `index.html` in a browser, or use Go Live in VS Code.
 
 ## Folder structure
-
+```
 saan-tayo-kakain/
 ├── css/
 │   └── style.css
@@ -24,3 +24,4 @@ saan-tayo-kakain/
 │   └── store.js
 ├── index.html
 └── README.md
+```
