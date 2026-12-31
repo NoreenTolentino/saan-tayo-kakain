@@ -2,7 +2,7 @@
 
 Decision roulette and craving log built with HTML, CSS, and vanilla JavaScript. Data is saved in localStorage.
 
-**Live preview:**
+**Live Site:**
 
 ## Features
 - Budget, distance, and recently-eaten filters
