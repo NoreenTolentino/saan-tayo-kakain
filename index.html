@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#FF5A36" />
+    <title>Saan Tayo Kakain?</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header><h1>Saan Tayo Kakain?</h1></header>
+      <main>
+        <section id="decide" class="tab active">
+          <div class="chips" id="budgetChips"></div>
+          <div class="chips" id="distChips"></div>
+          <label class="switch"
+            ><input type="checkbox" id="recent" /> Exclude recently eaten (last
+            3 days)</label
+          >
+          <button class="ghost" id="reset">Undo Veto / Reset Round</button>
+          <div id="candidates"></div>
+          <button class="cta" id="spin"></button>
+        </section>
+        <section id="kainan" class="tab">
+          <button class="primary wide" id="add">+ Add Kainan</button>
+          <input
+            type="search"
+            id="search"
+            placeholder="Search name or craving note"
+          />
+          <div class="chips" id="catChips"></div>
+          <p id="count"></p>
+          <div id="places"></div>
+        </section>
+        <section id="history" class="tab">
+          <div class="fav" id="fav"></div>
+          <div id="logs"></div>
+          <button class="ghost" id="clear">Clear History</button>
+          <h2>Backup / Restore Data (JSON)</h2>
+          <button class="ghost" id="export">Export</button>
+          <label class="ghost"
+            >Import<input type="file" id="import" accept=".json" hidden
+          /></label>
+        </section>
+      </main>
+      <nav>
+        <button data-tab="decide" class="on">🎲<span>Decide</span></button>
+        <button data-tab="kainan">🍜<span>My Kainan</span></button>
+        <button data-tab="history">🕘<span>History</span></button>
+      </nav>
+    </div>
+
+    <dialog id="formBox">
+      <form id="form" method="dialog">
+        <h2 id="formTitle"></h2>
+        <input type="hidden" name="id" />
+        <label>Name<input name="name" required maxlength="60" /></label>
+        <label>Category<select name="category"></select></label>
+        <label
+          >Budget<select name="budget">
+            <option value="₱">₱ Under ₱200</option>
+            <option value="₱₱">₱₱ ₱200–₱500</option>
+            <option value="₱₱₱">₱₱₱ ₱500+</option>
+          </select></label
+        >
+        <label
+          >Distance<select name="distance">
+            <option>Walking</option>
+            <option>Malapit</option>
+            <option>Malayo</option>
+          </select></label
+        >
+        <label
+          >Craving note<input name="note" placeholder="C3 spicy + extra rice"
+        /></label>
+        <button class="primary wide">Save</button>
+        <button class="ghost wide" value="cancel" formnovalidate>Cancel</button>
+      </form>
+    </dialog>
+
+    <dialog id="winBox">
+      <p>Dito tayo kakain!</p>
+      <h2 id="winName"></h2>
+      <button class="primary wide" id="eat">Tara, Kain Na! (Log Visit)</button>
+      <button class="ghost wide" id="again">Spin Ulit</button>
+    </dialog>
+
+    <div id="toast" role="status"></div>
+    <script src="js/store.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
